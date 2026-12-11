@@ -10,13 +10,15 @@ PAGINAS = {
     "🏠 Início": inicio.mostrar,
     "👤 Minha conta": conta.mostrar,
     "⚽ Modalidades": modalidades.mostrar,
-    "🏆 Campeonatos": campeonatos.mostrar,
+    "🏆 Campeonatos": campeonatos.meostrar,
     "📅 Reservas": reservas.mostrar,
-    "💪 Treinamentos": treinos.mostrar,
+    "💪 Treinamentos": treinos.mostrar,a
     "🥗 Dicas de saúde": saude.mostrar,
 }
 
+
 def criar_organizador_online():
+    """Na publicação online, cria o organizador a partir dos Secrets do Streamlit."""
     try:
         dados = dict(st.secrets["organizador"])
     except (KeyError, FileNotFoundError):
