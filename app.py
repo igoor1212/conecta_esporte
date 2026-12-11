@@ -10,9 +10,9 @@ PAGINAS = {
     "🏠 Início": inicio.mostrar,
     "👤 Minha conta": conta.mostrar,
     "⚽ Modalidades": modalidades.mostrar,
-    "🏆 Campeonatos": campeonatos.meostrar,
+    "🏆 Campeonatos": campeonatos.mostrar,
     "📅 Reservas": reservas.mostrar,
-    "💪 Treinamentos": treinos.mostrar,a
+    "💪 Treinamentos": treinos.mostrar,
     "🥗 Dicas de saúde": saude.mostrar,
 }
 
