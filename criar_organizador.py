@@ -2,7 +2,7 @@
 from getpass import getpass
 
 import database
-from servicos import usuarios
+import s_usuarios as usuarios
 
 
 def main():

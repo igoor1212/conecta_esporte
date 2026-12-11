@@ -3,8 +3,14 @@ import streamlit as st
 
 import database
 import ui
-from servicos import usuarios
-from telas import campeonatos, conta, inicio, modalidades, reservas, saude, treinos
+import s_usuarios as usuarios
+import t_campeonatos as campeonatos
+import t_conta as conta
+import t_inicio as inicio
+import t_modalidades as modalidades
+import t_reservas as reservas
+import t_saude as saude
+import t_treinos as treinos
 
 PAGINAS = {
     "🏠 Início": inicio.mostrar,
